@@ -1,0 +1,7 @@
+name: TestPackage
+version: 0.1.0
+language: go
+nodes:
+    - name: TestNode
+      input: TestInput
+      output: TestOutput
